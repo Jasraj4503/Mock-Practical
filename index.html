@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Invoice System</h2>
+
+
+        <div class="input-section">
+            <input type="text" placeholder="Item Name" id="ItemName">
+            <input type="number" placeholder="Qty" id="Qty">
+            <input type="number" placeholder="Price per Unit" id="Price">
+            <input type="number" placeholder="discount" id="discount">
+            <button id="AddItem" onclick="AddItem()">Add Item</button>
+        </div>
+
+        <table border="2" class="table">
+            <thead>
+                <tr>
+                    <th>Item Name</th>
+                    <th>Qty</th>
+                    <th>Price</th>
+                    <th>Discount</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+            </tbody>
+        </table>
+
+
+        <div class="Total">
+            <div>SubTotal ₹: <span id="Subtotal">0</span></div>
+            <div>Total Discount ₹: <span id="totaldiscount">0</span></div>
+            <div>Taxes ₹: <span id="tax">0</span></div>
+            <div>Final Total ₹: <span id="finalTotal">0</span></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

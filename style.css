@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    height: 500px;
+    width: 60%;
+    box-shadow: 2px 2px 8px 2px;
+}
+h2{
+    text-align: center;
+}
+.input-section{
+    margin-top: 20px;
+    overflow-x: auto;
+    place-items: center;
+}
+#AddItem{
+    background-color: green;
+    color: white;
+    height:20px;
+    width: 60px ;
+}
+.table{
+    margin-top: 30px;
+    height: 30px;
+    width: 100%;
+    text-align: center;
+}
+.Total{
+    text-align: right;
+    margin-top: 80px;
+    font-weight: bold;
+    margin-right: 10px;
+}
